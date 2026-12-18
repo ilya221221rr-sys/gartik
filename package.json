@@ -1,0 +1,8 @@
+{
+  "name": "gartic-assistant",
+  "productName": "Gartic Assistant",
+  "version": "1.0.0",
+  "description": "Помощник для рисования в Gartic Phone: трафарет поверх окон и подсказки по цветам",
+  "main": "main.cjs",
+  "type": "commonjs"
+}
